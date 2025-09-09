@@ -1,1 +1,56 @@
-/* Your CSS here. */
+body {
+    background-color: rgb(255, 255, 255);
+    font-family: Times, serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .card {
+    background-color: rgb(77, 77, 77);
+    width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(71, 71, 71, 0.432);
+    color: white;
+  }
+  
+  .card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 5px;
+  }
+  
+  .card h1 {
+    margin: 15px 0 5px 0;
+    font-size: 30px;
+    font-weight: bold;
+  }
+  
+  .card h3 {
+    margin: 0;
+    font-style: italic;
+    font-weight: normal;
+    font-size: 16px;
+  }
+  
+  .card a {
+    display: inline-block;
+    margin: 10px 0;
+    text-decoration: underline;
+    color: rgb(185, 0, 185);
+    font-weight: bold;
+  }
+  
+  .card a:hover {
+    color: rgb(255, 0, 255);
+  }
+  
+  .card p {
+    margin: 15px 0;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: left;
+  }
+  
